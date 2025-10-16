@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Zynavix CPA Marketing Expert</title>
+    <meta name="description" content="Get in touch with Zynavix for professional CPA marketing services. Free consultation available for campaign optimization and affiliate marketing strategy.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Core Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    
+    <!-- Custom Styles -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, #0066FF 0%, #0044CC 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #0066FF 0%, #0044CC 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 102, 255, 0.3);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #0066FF;
+        }
+        
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #0066FF;
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .form-input {
+            transition: all 0.3s ease;
+            border: 2px solid #e2e8f0;
+        }
+        
+        .form-input:focus {
+            border-color: #0066FF;
+            box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
+        }
+        
+        .contact-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 102, 255, 0.1);
+        }
+        
+        .social-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-2px);
+            color: #0066FF;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            background-color: #f8fafc;
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-answer.open {
+            max-height: 200px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-gradient">Zynavix</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="services.html" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium">Services</a>
+                        <a href="portfolio.html" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium">Portfolio</a>
+                        <a href="contact.html" class="nav-link active text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600">Home</a>
+                <a href="services.html" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600">Services</a>
+                <a href="portfolio.html" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600">Portfolio</a>
+                <a href="contact.html" class="block px-3 py-2 text-base font-medium text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center reveal">
+                <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
+                    Let's <span class="text-gradient">Connect</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Ready to scale your CPA performance? Let's discuss your goals and explore how data-driven strategies can accelerate your affiliate marketing success.
+                </p>
+                <div class="flex justify-center">
+                    <a href="#contact-form" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg inline-flex items-center">
+                        Start Conversation
+                        <svg class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Get in <span class="text-gradient">Touch</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Multiple ways to connect and start the conversation about your CPA marketing goals
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Email Contact -->
+                <div class="contact-card p-8 rounded-2xl text-center reveal">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Email</h3>
+                    <p class="text-gray-600 mb-4">
+                        For detailed project discussions and campaign analysis
+                    </p>
+                    <a href="mailto:zynavixpro@gmail.com" class="text-blue-600 font-semibold hover:text-blue-800">
+                        zynavixpro@gmail.com
+                    </a>
+                    <div class="mt-4 text-sm text-gray-500">
+                        Response within 24 hours
+                    </div>
+                </div>
+                
+                <!-- TikTok -->
+                <div class="contact-card p-8 rounded-2xl text-center reveal">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">TikTok</h3>
+                    <p class="text-gray-600 mb-4">
+                        Follow for CPA marketing tips and industry insights
+                    </p>
+                    <a href="https://www.tiktok.com/@zynavix" target="_blank" class="text-blue-600 font-semibold hover:text-blue-800">
+                        @zynavix
+                    </a>
+                    <div class="mt-4 text-sm text-gray-500">
+                        Daily marketing content
+                    </div>
+                </div>
+                
+                <!-- Instagram -->
+                <div class="contact-card p-8 rounded-2xl text-center reveal">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 6.62 5.367 11.987 11.988 11.987s11.987-5.367 11.987-11.987C24.004 5.367 18.637.001 12.017.001zM8.449 16.988c-1.297 0-2.448-.49-3.323-1.297C4.198 14.895 3.708 13.744 3.708 12.447s.49-2.448 1.418-3.323c.875-.875 2.026-1.297 3.323-1.297s2.448.422 3.323 1.297c.928.875 1.418 2.026 1.418 3.323s-.49 2.448-1.418 3.244c-.875.807-2.026 1.297-3.323 1.297zm7.83-1.297c-.928.807-2.026 1.297-3.323 1.297s-2.448-.49-3.323-1.297c-.928-.875-1.418-2.026-1.418-3.323s.49-2.448 1.418-3.323c.875-.875 2.026-1.297 3.323-1.297s2.448.422 3.323 1.297c.928.875 1.418 2.026 1.418 3.323s-.49 2.448-1.418 3.244z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Instagram</h3>
+                    <p class="text-gray-600 mb-4">
+                        Behind-the-scenes and success stories
+                    </p>
+                    <a href="https://www.instagram.com/zynavix" target="_blank" class="text-blue-600 font-semibold hover:text-blue-800">
+                        @zynavix
+                    </a>
+                    <div class="mt-4 text-sm text-gray-500">
+                        Weekly case studies
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact-form" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Start Your <span class="text-gradient">Project</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Tell me about your CPA marketing goals and I'll provide a customized strategy for your success
+                </p>
+            </div>
+            
+            <div class="bg-white p-8 md:p-12 rounded-2xl shadow-lg reveal">
+                <form id="contact-form-element" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Full Name *
+                            </label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required 
+                                class="form-input w-full px-4 py-3 rounded-lg bg-gray-50 border-gray-200 focus:bg-white"
+                                placeholder="Your full name"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Email Address *
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required 
+                                class="form-input w-full px-4 py-3 rounded-lg bg-gray-50 border-gray-200 focus:bg-white"
+                                placeholder="your.email@company.com"
+                            >
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="company" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Company/Website
+                            </label>
+                            <input 
+                                type="text" 
+                                id="company" 
+                                name="company" 
+                                class="form-input w-full px-4 py-3 rounded-lg bg-gray-50 border-gray-200 focus:bg-white"
+                                placeholder="Your company or website"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label for="budget" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Monthly Budget Range
+                            </label>
+                            <select 
+                                id="budget" 
+                                name="budget" 
+                                class="form-input w-full px-4 py-3 rounded-lg bg-gray-50 border-gray-200 focus:bg-white"
+                            >
+                                <option value="">Select budget range</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-15k">$5,000 - $15,000</option>
+                                <option value="15k-50k">$15,000 - $50,000</option>
+                                <option value="50k-plus">$50,000+</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="services" class="block text-sm font-semibold text-gray-700 mb-2">
+                            Services Interested In
+                        </label>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services" value="campaign-optimization" class="mr-2 text-blue-600">
+                                <span class="text-gray-700">Campaign Optimization</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services" value="traffic-management" class="mr-2 text-blue-600">
+                                <span class="text-gray-700">Traffic Management</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services" value="conversion-consulting" class="mr-2 text-blue-600">
+                                <span class="text-gray-700">Conversion Consulting</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services" value="paid-ads-strategy" class="mr-2 text-blue-600">
+                                <span class="text-gray-700">Paid Ads Strategy</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services" value="lead-generation" class="mr-2 text-blue-600">
+                                <span class="text-gray-700">Lead Generation</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services" value="analytics-tracking" class="mr-2 text-blue-600">
+                                <span class="text-gray-700">Analytics & Tracking</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">
+                            Project Details *
+                        </label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="6" 
+                            required 
+                            class="form-input w-full px-4 py-3 rounded-lg bg-gray-50 border-gray-200 focus:bg-white"
+                            placeholder="Tell me about your current campaigns, goals, challenges, and what you hope to achieve..."
+                        ></textarea>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button 
+                            type="submit" 
+                            class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg inline-flex items-center"
+                        >
+                            <span id="submit-text">Send Message</span>
+                            <svg class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                            </svg>
+                        </button>
+                        <div id="form-status" class="mt-4 text-sm"></div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Frequently Asked <span class="text-gradient">Questions</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Common questions about working together and CPA marketing services
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="faq-item p-6 rounded-lg reveal">
+                    <button class="faq-question w-full text-left flex items-center justify-between">
+                        <h3 class="text-lg font-semibold text-gray-900">How quickly can I expect to see results?</h3>
+                        <svg class="w-5 h-5 text-gray-500 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer mt-4">
+                        <p class="text-gray-600">
+                            Initial improvements are typically visible within 2-3 weeks of campaign optimization. However, significant scaling and ROI improvements usually take 4-8 weeks as we systematically test and optimize all campaign elements. Every campaign is different, but I provide regular updates and transparent reporting throughout the process.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item p-6 rounded-lg reveal">
+                    <button class="faq-question w-full text-left flex items-center justify-between">
+                        <h3 class="text-lg font-semibold text-gray-900">What traffic sources do you work with?</h3>
+                        <svg class="w-5 h-5 text-gray-500 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer mt-4">
+                        <p class="text-gray-600">
+                            I have extensive experience with Facebook Ads, Google Ads, Native advertising (Taboola, Outbrain, MGID), TikTok Ads, and programmatic platforms. I also work with affiliate networks and can help optimize your current traffic sources or identify new profitable opportunities based on your vertical and budget.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item p-6 rounded-lg reveal">
+                    <button class="faq-question w-full text-left flex items-center justify-between">
+                        <h3 class="text-lg font-semibold text-gray-900">Do you work with new affiliates or only experienced marketers?</h3>
+                        <svg class="w-5 h-5 text-gray-500 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer mt-4">
+                        <p class="text-gray-600">
+                            I work with affiliates at all levels, from beginners looking to get started with CPA marketing to experienced marketers wanting to scale their campaigns. For newcomers, I can help with network approval, campaign setup, and foundational strategies. For experienced marketers, I focus on advanced optimization and scaling techniques.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item p-6 rounded-lg reveal">
+                    <button class="faq-question w-full text-left flex items-center justify-between">
+                        <h3 class="text-lg font-semibold text-gray-900">What's your pricing structure?</h3>
+                        <svg class="w-5 h-5 text-gray-500 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer mt-4">
+                        <p class="text-gray-600">
+                            Pricing depends on the scope and complexity of your project. I offer monthly retainer packages for ongoing campaign management, project-based pricing for specific optimizations, and performance-based arrangements for certain partnerships. After our initial consultation, I'll provide a detailed proposal tailored to your needs and budget.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item p-6 rounded-lg reveal">
+                    <button class="faq-question w-full text-left flex items-center justify-between">
+                        <h3 class="text-lg font-semibold text-gray-900">Can you help with CPA network approval?</h3>
+                        <svg class="w-5 h-5 text-gray-500 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer mt-4">
+                        <p class="text-gray-600">
+                            Yes, I can assist with CPA network applications and approval processes. I know what networks look for in quality affiliates and can help you prepare your application, website, and marketing strategy to increase your approval chances with top networks like MaxBounty, CPA Grip, and others.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item p-6 rounded-lg reveal">
+                    <button class="faq-question w-full text-left flex items-center justify-between">
+                        <h3 class="text-lg font-semibold text-gray-900">What verticals do you specialize in?</h3>
+                        <svg class="w-5 h-5 text-gray-500 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer mt-4">
+                        <p class="text-gray-600">
+                            I have proven experience across multiple verticals including dating, finance, nutra/health, insurance, and e-commerce. Each vertical has unique characteristics and compliance requirements, and I adapt strategies accordingly. I'm always open to exploring new verticals and bringing proven optimization techniques to different markets.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Ready to Scale Your <span class="text-gradient">CPA Performance?</span>
+            </h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Don't let another day pass with underperforming campaigns. Let's work together to unlock your full affiliate marketing potential.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#contact-form" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg inline-flex items-center">
+                    Get Started Today
+                    <svg class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                    </svg>
+                </a>
+                <a href="mailto:zynavixpro@gmail.com" class="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                    Email Direct
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold text-gradient mb-4">Zynavix</h3>
+                <p class="text-gray-400 mb-6">Professional CPA Marketing & Growth Strategy</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://www.tiktok.com/@zynavix" target="_blank" class="social-icon text-gray-400 hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/zynavix" target="_blank" class="social-icon text-gray-400 hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 6.62 5.367 11.987 11.988 11.987s11.987-5.367 11.987-11.987C24.004 5.367 18.637.001 12.017.001zM8.449 16.988c-1.297 0-2.448-.49-3.323-1.297C4.198 14.895 3.708 13.744 3.708 12.447s.49-2.448 1.418-3.323c.875-.875 2.026-1.297 3.323-1.297s2.448.422 3.323 1.297c.928.875 1.418 2.026 1.418 3.323s-.49 2.448-1.418 3.244c-.875.807-2.026 1.297-3.323 1.297zm7.83-1.297c-.928.807-2.026 1.297-3.323 1.297s-2.448-.49-3.323-1.297c-.928-.875-1.418-2.026-1.418-3.323s.49-2.448 1.418-3.323c.875-.875 2.026-1.297 3.323-1.297s2.448.422 3.323 1.297c.928.875 1.418 2.026 1.418 3.323s-.49 2.448-1.418 3.244z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:zynavixpro@gmail.com" class="social-icon text-gray-400 hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </a>
+                </div>
+                <p class="text-gray-500 text-sm">
+                    © 2024 Zynavix. All rights reserved. Professional CPA Marketing Services.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
